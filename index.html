@@ -124,29 +124,36 @@
   </div>
 </section>
 
-<section id="rejoindre" class="sec">
-  <div class="wrap join">
-    <img src="img/join-1.jpg" width="800" height="1000" loading="lazy" alt="Famille accueillie au sein de G12">
-    <div class="join-form">
-      <h2>Venez à notre rencontre</h2>
-      <p class="sub">Dites-nous qui vous êtes, nous vous répondons personnellement.</p>
-      <form id="form" novalidate>
-        <label>Votre nom<input name="nom" required autocomplete="name"></label>
-        <label>E-mail ou numéro WhatsApp<input name="contact" required autocomplete="email"></label>
-        <label>Votre message<textarea name="msg" rows="4" required></textarea></label>
-        <button class="btn" type="submit">Envoyer mon message</button>
-        <p class="note" id="note" role="status"></p>
-      </form>
-    </div>
-  </div>
-</section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <a class="brand" href="#accueil" aria-label="G12, accueil"><span>G12</span></a>
-    <p>Famille en OR</p>
-    <p>© <span id="an"></span> G12. Tous droits réservés.</p>
+<footer id="rejoindre" class="site-footer">
+  <div class="wrap footer-main">
+    <div class="footer-intro">
+      <p class="footer-kicker">Une question ? Parlons-en.</p>
+      <h2>Le bureau<br>de G12</h2>
+      <p>Pour en savoir plus sur l'association, ses rencontres ou l'adhésion, contactez un membre du bureau.</p>
+    </div>
+    <div class="footer-contacts">
+      <section class="contact-item" aria-labelledby="contact-presidence">
+        <h3 id="contact-presidence">Présidence</h3>
+        <p class="contact-name">Nadège Mballa</p>
+        <a href="mailto:presidence@g12-cameroun.example">presidence@g12-cameroun.example</a>
+        <p class="contact-phone">Tél. / WhatsApp : +237 6XX XX XX XX</p>
+      </section>
+      <section class="contact-item" aria-labelledby="contact-secretariat">
+        <h3 id="contact-secretariat">Secrétariat</h3>
+        <p class="contact-name">Armand Tchoumi</p>
+        <a href="mailto:secretariat@g12-cameroun.example">secretariat@g12-cameroun.example</a>
+        <p class="contact-phone">Tél. / WhatsApp : +237 6XX XX XX XX</p>
+      </section>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap foot">
+      <a class="brand" href="#accueil" aria-label="G12, retour à l'accueil"><span>G12</span></a>
+      <p>Famille en OR</p>
+      <p>© <span id="an"></span> G12</p>
+    </div>
   </div>
 </footer>
 <script src="js/main.js"></script>
